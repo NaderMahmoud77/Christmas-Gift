@@ -1,0 +1,8 @@
+// import file all and var and class
+@use "./sass/golobel/all-and-var-and-class" as *;
+
+// !import file header
+@use "./sass/header/nav-bar" as *;
+
+// !import file hero section
+@use './sass/all-section/allSection' as * ;
